@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>Сборка мебели в Алматы</title>
+<meta name="description" content="Сборка шкафов, кроватей, кухонь, комодов и другой мебели в Алматы. Быстрый выезд, аккуратная работа, гарантия на сборку до 6 месяцев.">
+<meta property="og:title" content="Сборка мебели в Алматы">
+<meta property="og:description" content="Быстро, аккуратно и с гарантией. Нажмите на мебель в 3D-комнате и узнайте цену сборки.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#f3f3f0">
+<script>try { if (localStorage.getItem("site-theme") === "dark") document.documentElement.setAttribute("data-site-theme", "dark"); } catch (e) {}</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230f4a2e'/%3E%3Cpath d='M19.6 8.4a1.3 1.3 0 0 0 0 1.9l2.1 2.1a1.3 1.3 0 0 0 1.9 0l3.6-3.6a7 7 0 0 1-9.3 9.3l-6.6 6.6a2.4 2.4 0 0 1-3.4-3.4l6.6-6.6a7 7 0 0 1 9.3-9.3z' fill='none' stroke='white' stroke-width='2' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css?v=4">
+<script type="importmap">
+{ "imports": { "three": "./vendor/three/build/three.module.js", "three/addons/": "./vendor/three/examples/jsm/" } }
+</script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-logo" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94z"/><path d="M3.2 3.2 12.4 12.4"/><path d="m15.2 13 5.8 5.8-2.2 2.2-5.8-5.8z"/></symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M12 2a10 10 0 0 0-8.66 15l-1.3 4.76 4.88-1.28A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-2.9.76.78-2.83-.2-.3A8.2 8.2 0 1 1 12 20.2z"/><path fill="currentColor" stroke="none" d="M16.5 14.1c-.25-.12-1.47-.72-1.7-.8-.23-.09-.4-.13-.56.12-.17.25-.64.8-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.38.1-.5.12-.12.26-.3.38-.44.13-.15.17-.25.25-.42.09-.17.05-.31-.02-.44-.06-.12-.56-1.35-.77-1.85-.2-.48-.4-.42-.56-.43h-.48a.92.92 0 0 0-.67.31c-.23.25-.88.86-.88 2.1s.9 2.44 1.03 2.6c.12.17 1.77 2.7 4.29 3.79.6.26 1.07.41 1.43.53.6.19 1.15.16 1.58.1.48-.07 1.47-.6 1.68-1.18.2-.58.2-1.08.14-1.18-.06-.1-.23-.17-.48-.29z"/></symbol>
+  <symbol id="i-zap" viewBox="0 0 24 24"><path d="M13 2.5 4.5 13.5H11l-1 8 8.5-11H12z"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 21.5s7.5-3.6 7.5-9.5V5.5L12 2.5l-7.5 3V12c0 5.9 7.5 9.5 7.5 9.5z"/><path d="m9 12 2 2 4-4"/></symbol>
+  <symbol id="i-badge" viewBox="0 0 24 24"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z"/><path d="m9 12 2 2 4-4"/></symbol>
+  <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M12 16v-4.5M12 8h.01"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+  <symbol id="i-calc" viewBox="0 0 24 24"><rect x="4.5" y="2.5" width="15" height="19" rx="2"/><path d="M8 6.5h8M8 11h.01M12 11h.01M16 11h.01M8 14.5h.01M12 14.5h.01M8 18h.01M12 18h.01M16 14.5V18"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3" y="4.5" width="18" height="17" rx="2"/><path d="M8 2.5v4M16 2.5v4M3 10h18M8 14h.01M12 14h.01M16 14h.01M8 17.5h.01M12 17.5h.01"/></symbol>
+  <symbol id="i-check-c" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="m8.5 12 2.5 2.5 4.5-5"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+  <symbol id="i-chev" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-explode" viewBox="0 0 24 24"><rect x="9" y="9" width="6" height="6" rx="1"/><path d="M12 2.5v4M12 17.5v4M2.5 12h4M17.5 12h4M10 4.5l2-2 2 2M10 19.5l2 2 2-2M4.5 10l-2 2 2 2M19.5 10l2 2-2 2"/></symbol>
+  <symbol id="i-rotate" viewBox="0 0 24 24"><path d="M3 12a9 9 0 0 1 15.5-6.2L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-15.5 6.2L3 16"/><path d="M3 21v-5h5"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="m12 2.5 2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M21.5 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 1.6 4.2 2 2 0 0 1 3.6 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.9.7 2.8a2 2 0 0 1-.5 2.1L7.6 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.9.6 2.8.7a2 2 0 0 1 1.7 2z"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M12 7v5l3.5 2"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M19.5 10c0 5.5-7.5 11.5-7.5 11.5S4.5 15.5 4.5 10a7.5 7.5 0 0 1 15 0z"/><circle cx="12" cy="10" r="2.8"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2.5 12h2M19.5 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20.5 14.1A8.5 8.5 0 1 1 9.9 3.5a6.8 6.8 0 0 0 10.6 10.6z"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+  <symbol id="i-cube" viewBox="0 0 24 24"><path d="M12 2.5 20.5 7v10L12 21.5 3.5 17V7z"/><path d="M3.5 7 12 11.5 20.5 7M12 11.5v10"/></symbol>
+  <symbol id="i-wardrobe" viewBox="0 0 24 24"><rect x="5" y="2.5" width="14" height="17" rx="1.5"/><path d="M12 2.5v17M10 9.5v3M14 9.5v3M7 19.5v2M17 19.5v2"/></symbol>
+  <symbol id="i-bed" viewBox="0 0 24 24"><path d="M3 19.5v-6A1.5 1.5 0 0 1 4.5 12h15a1.5 1.5 0 0 1 1.5 1.5v6"/><path d="M5 12V7.5A1.5 1.5 0 0 1 6.5 6h11A1.5 1.5 0 0 1 19 7.5V12"/><path d="M3 16.5h18"/><path d="M8 12v-1a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1v1"/></symbol>
+  <symbol id="i-table" viewBox="0 0 24 24"><rect x="2.5" y="6" width="19" height="3" rx="1"/><path d="M5 9v10.5M19 9v10.5M5 13.5h14"/></symbol>
+  <symbol id="i-dresser" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="15.5" rx="1.5"/><path d="M4 8.2h16M4 13.4h16M10.5 5.6h3M10.5 10.8h3M10.5 16h3M6.5 18.5v2.5M17.5 18.5v2.5"/></symbol>
+  <symbol id="i-shelves" viewBox="0 0 24 24"><rect x="4.5" y="2.5" width="15" height="19" rx="1"/><path d="M4.5 9h15M4.5 15h15M7.5 9V5.5M9.5 9V6.2M12.5 15v-3.5M14.5 15v-3M16 21.5v-3.5"/></symbol>
+  <symbol id="i-kitchen" viewBox="0 0 24 24"><rect x="3" y="2.5" width="18" height="6.5" rx="1"/><rect x="3" y="12" width="18" height="9.5" rx="1"/><path d="M12 2.5V9M12 12v9.5M10 5.8h.01M14 5.8h.01M7 14.5h2.5M14.5 14.5H17"/></symbol>
+  <symbol id="i-dots" viewBox="0 0 24 24"><circle cx="5" cy="12" r="1.4" fill="currentColor"/><circle cx="12" cy="12" r="1.4" fill="currentColor"/><circle cx="19" cy="12" r="1.4" fill="currentColor"/></symbol>
+</svg>
+
+<a class="skip" href="#main">К содержанию</a>
+
+<header class="top" id="top">
+  <div class="wrap top-in">
+    <a class="logo" href="#home" aria-label="Сборка мебели — на главную">
+      <svg class="ic logo-ic" aria-hidden="true"><use href="#i-logo"/></svg>
+      <span class="logo-tx"><b>Сборка мебели</b><small>Профессиональная сборка в Алматы</small></span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Разделы сайта">
+      <a href="#home" class="on">Главная</a>
+      <a href="#prices">Цены</a>
+      <a href="#reviews">Отзывы</a>
+      <a href="#about">О мастере</a>
+    </nav>
+    <button class="theme-btn" id="themeBtn" type="button" aria-pressed="false" aria-label="Включить тёмную тему" title="Тёмная тема">
+      <svg class="ic ic-moon" aria-hidden="true"><use href="#i-moon"/></svg>
+      <svg class="ic ic-sun" aria-hidden="true"><use href="#i-sun"/></svg>
+    </button>
+    <a class="btn btn-solid btn-top" data-wa href="#" target="_blank" rel="noopener">
+      <svg class="ic" aria-hidden="true"><use href="#i-wa"/></svg><span>Написать в WhatsApp</span>
+    </a>
+    <button class="burger" id="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav">
+      <svg class="ic" aria-hidden="true"><use href="#i-menu"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="home" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div class="hero-copy" id="heroCopy">
+        <h1 id="heroTitle">Сборка мебели<br>в Алматы</h1>
+        <p class="lead">Быстро, аккуратно и с гарантией. Соберу вашу мебель дома или в офисе.</p>
+        <ul class="feats">
+          <li><span class="tile"><svg class="ic" aria-hidden="true"><use href="#i-zap"/></svg></span><span><b>Быстрый выезд</b><small>В удобное для вас время</small></span></li>
+          <li><span class="tile"><svg class="ic" aria-hidden="true"><use href="#i-shield"/></svg></span><span><b>Аккуратная работа</b><small>Без повреждений и грязи</small></span></li>
+          <li><span class="tile"><svg class="ic" aria-hidden="true"><use href="#i-badge"/></svg></span><span><b>Гарантия на сборку</b><small>До 6 месяцев</small></span></li>
+        </ul>
+      </div>
+
+      <div class="stage" id="stage">
+        <canvas id="scene" role="img" aria-label="3D-комната с мебелью. Нажмите на предмет, чтобы увидеть цену сборки."></canvas>
+        <div class="hotspots" id="hotspots"></div>
+        <p class="stage-hint"><svg class="ic" aria-hidden="true"><use href="#i-rotate"/></svg>Покрутите комнату и нажмите на мебель</p>
+        <p class="stage-msg" id="stageMsg">Загружаем 3D-комнату…</p>
+      </div>
+
+      <aside class="panel" id="panel" aria-label="Выбранная мебель" aria-live="polite">
+        <button class="panel-x" id="panelClose" type="button" aria-label="Закрыть карточку">
+          <svg class="ic" aria-hidden="true"><use href="#i-x"/></svg>
+        </button>
+        <div class="panel-head">
+          <div class="thumb" id="pThumb"><svg class="ic" aria-hidden="true"><use href="#i-wardrobe"/></svg></div>
+          <div>
+            <h2 id="pName">Шкаф</h2>
+            <p id="pDesc">Сборка корпуса, дверей и фурнитуры</p>
+          </div>
+        </div>
+        <div class="panel-body">
+          <p class="panel-price"><span>Цена сборки:</span><strong id="pPrice">от 6&nbsp;000&nbsp;₸</strong><small id="pUnit" hidden></small></p>
+          <p class="panel-note"><svg class="ic" aria-hidden="true"><use href="#i-info"/></svg>Итоговая стоимость зависит от размера, сложности и модели.</p>
+          <div class="panel-actions">
+            <a class="btn btn-solid" id="pOrder" data-wa href="#" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-wa"/></svg>Заказать сборку</a>
+            <button class="btn btn-line" id="pCalc" type="button"><svg class="ic" aria-hidden="true"><use href="#i-calc"/></svg>Рассчитать точную цену</button>
+          </div>
+          <button class="panel-play" id="pAssemble" type="button"><svg class="ic" aria-hidden="true"><use href="#i-explode"/></svg>Показать сборку в 3D</button>
+        </div>
+      </aside>
+    </div>
+
+    <div class="wrap">
+      <div class="chips" id="chips" role="group" aria-label="Тип мебели"></div>
+      <ol class="steps">
+        <li><svg class="ic" aria-hidden="true"><use href="#i-cal"/></svg><span><b>1. Оставьте заявку</b><small>Удобным для вас способом</small></span></li>
+        <li><svg class="ic" aria-hidden="true"><use href="#i-logo"/></svg><span><b>2. Мастер приедет</b><small>В согласованное время</small></span></li>
+        <li><svg class="ic" aria-hidden="true"><use href="#i-check-c"/></svg><span><b>3. Соберёт мебель</b><small>Быстро и аккуратно</small></span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="band" id="prices" aria-labelledby="pricesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2 id="pricesTitle">Цены на сборку</h2>
+          <p>Цена «от» указана за стандартное изделие. Точную сумму назову по фото или ссылке на модель.</p>
+        </div>
+        <button class="btn btn-line" type="button" data-calc><svg class="ic" aria-hidden="true"><use href="#i-calc"/></svg>Калькулятор</button>
+      </div>
+      <div class="price-grid" id="priceGrid"></div>
+    </div>
+  </section>
+
+  <section class="band band-soft" id="reviews" aria-labelledby="reviewsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2 id="reviewsTitle">Отзывы</h2>
+          <p>Что говорят клиенты после сборки.</p>
+        </div>
+        <a class="btn btn-line" data-wa data-wa-msg="Здравствуйте! Хочу оставить отзыв о сборке." href="#" target="_blank" rel="noopener">Оставить отзыв</a>
+      </div>
+      <div class="rev-grid" id="revGrid"></div>
+    </div>
+  </section>
+
+  <section class="band" id="about" aria-labelledby="aboutTitle">
+    <div class="wrap about-grid">
+      <figure class="about-fig" id="aboutFig">
+        <div class="about-img" id="aboutImg"></div>
+        <figcaption>Каждая деталь — на своём месте</figcaption>
+      </figure>
+      <div class="about-copy">
+        <h2 id="aboutTitle">О мастере</h2>
+        <p class="about-name" id="masterName" hidden></p>
+        <p>Собираю корпусную мебель: шкафы, кухни, кровати, комоды, столы и стеллажи — из магазина и на заказ. Приезжаю со своим инструментом и работаю по схеме производителя.</p>
+        <p>После сборки выставляю двери и ящики, проверяю каждое соединение и показываю результат. Вы платите, только когда всё устраивает.</p>
+        <ul class="checks">
+          <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Свой профессиональный инструмент</li>
+          <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Регулировка дверей, петель и ящиков</li>
+          <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Крепление высокой мебели к стене</li>
+          <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Уберу упаковку после работы</li>
+        </ul>
+        <dl class="facts">
+          <div><dt id="fGuarantee">до 6 мес.</dt><dd>гарантия на сборку</dd></div>
+          <div><dt id="fMin">от 2 000 ₸</dt><dd>минимальный заказ</dd></div>
+          <div><dt>весь город</dt><dd>выезд по Алматы</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="band band-soft" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head"><div><h2 id="faqTitle">Частые вопросы</h2></div></div>
+      <div class="faq">
+        <div><h3>Как узнать точную цену?</h3><p>Пришлите в WhatsApp фото, ссылку на модель или схему из инструкции — назову цену до выезда. Примерно посчитать можно в калькуляторе.</p></div>
+        <div><h3>Сколько длится сборка?</h3><p>Комод или стол — около часа, распашной шкаф — 2–3 часа, шкаф-купе — до 4 часов. Кухня обычно занимает один-два дня.</p></div>
+        <div><h3>Что подготовить к приезду?</h3><p>Освободите место для сборки и проверьте, что все коробки на месте. Инструмент привезу с собой.</p></div>
+        <div><h3>Что входит в гарантию?</h3><p>Если в течение гарантийного срока что-то разболтается или перекосится по вине сборки — приеду и исправлю бесплатно.</p></div>
+        <div><h3>Разбираете старую мебель?</h3><p>Да, перед сборкой новой. Разборка стоит половину цены сборки этого изделия.</p></div>
+        <div><h3>Как оплатить?</h3><p>Наличными или переводом после того, как вы проверили и приняли работу.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta" aria-labelledby="ctaTitle">
+    <div class="wrap cta-in">
+      <div>
+        <h2 id="ctaTitle">Пришлите фото мебели — назову цену</h2>
+        <p>Напишите модель или пришлите фото, адрес и удобное время.</p>
+      </div>
+      <a class="btn btn-white" data-wa href="#" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-wa"/></svg>Написать в WhatsApp</a>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <a class="logo" href="#home">
+      <svg class="ic logo-ic" aria-hidden="true"><use href="#i-logo"/></svg>
+      <span class="logo-tx"><b>Сборка мебели</b><small>Профессиональная сборка в Алматы</small></span>
+    </a>
+    <ul class="contacts">
+      <li><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg><a id="phoneLink" href="#">+7 700 000 00 00</a></li>
+      <li><svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg><span id="hoursText">Ежедневно, 9:00–21:00</span></li>
+      <li><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg><span>Алматы и пригород</span></li>
+    </ul>
+    <nav class="foot-nav" aria-label="Разделы">
+      <a href="#prices">Цены</a><a href="#reviews">Отзывы</a><a href="#about">О мастере</a><a href="#faq">Вопросы</a>
+    </nav>
+  </div>
+  <p class="wrap demo" id="demoNote" hidden>Цены, часы работы и отзывы на этой странице — примеры. Их меняют в файле js/config.js.</p>
+</footer>
+
+<a class="wa-float" data-wa href="#" target="_blank" rel="noopener" aria-label="Написать в WhatsApp"><svg class="ic" aria-hidden="true"><use href="#i-wa"/></svg></a>
+
+<dialog class="calc" id="calc" aria-labelledby="calcTitle">
+  <form class="calc-in" id="calcForm">
+    <div class="calc-top">
+      <h2 id="calcTitle">Расчёт стоимости</h2>
+      <button class="panel-x" type="button" id="calcClose" aria-label="Закрыть расчёт"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg></button>
+    </div>
+    <div class="calc-grid">
+      <div class="calc-fields">
+        <label class="lbl" for="cItem">Что собрать</label>
+        <select id="cItem" name="item"></select>
+        <label class="lbl" for="cQty" id="cQtyLabel">Количество</label>
+        <div class="qty">
+          <button type="button" data-q="-1" aria-label="Меньше">−</button>
+          <input id="cQty" name="qty" type="number" min="1" max="30" value="1" inputmode="numeric">
+          <button type="button" data-q="1" aria-label="Больше">+</button>
+        </div>
+        <fieldset>
+          <legend class="lbl">Сложность</legend>
+          <label class="opt"><input type="radio" name="cx" value="1" checked><span><b>Стандартная</b><small>Обычная модель по инструкции</small></span></label>
+          <label class="opt"><input type="radio" name="cx" value="1.3"><span><b>Сложная, +30%</b><small>Зеркала, подсветка, купе, большие размеры</small></span></label>
+        </fieldset>
+        <fieldset id="cExtras"><legend class="lbl">Дополнительно</legend></fieldset>
+      </div>
+      <div class="calc-res">
+        <div class="thumb thumb-lg" id="cThumb"></div>
+        <span class="muted">Примерная стоимость</span>
+        <strong id="cTotal">6 000 ₸</strong>
+        <ul class="calc-break" id="cBreak"></ul>
+        <a class="btn btn-solid" id="cSend" href="#" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-wa"/></svg>Отправить расчёт</a>
+        <small class="muted">Точную цену подтвержу по фото или ссылке на модель.</small>
+      </div>
+    </div>
+  </form>
+</dialog>
+
+<script type="module" src="js/app.js?v=4"></script>
+</body>
+</html>
